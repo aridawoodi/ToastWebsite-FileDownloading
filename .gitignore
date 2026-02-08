@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Downloads
+downloads/
+*.zip
+
+# Environment and secrets
+.env
+.env.*
+.env.local
+.env.*.local
+toast_session.json
+toast_session.pkl
+**/secrets/
+**/secret/
+*.secret
+*.secrets
+*credentials*
+*credential*
+
+# PKI and certificates
+*.pem
+*.key
+*.crt
+*.cer
+*.cert
+*.p12
+*.pfx
+*.jks
+*.keystore
+**/certs/
+**/certificates/
+**/ssl/
+**/keys/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

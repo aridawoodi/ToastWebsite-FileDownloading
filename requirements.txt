@@ -1,0 +1,8 @@
+# Toast Sales Summary Automation Dependencies
+# Using Selenium instead of Playwright due to Python 3.14 compatibility
+
+selenium==4.27.1
+webdriver-manager==4.0.2
+python-dotenv==1.0.0
+undetected-chromedriver==3.5.5
+setuptools>=75.0.0
